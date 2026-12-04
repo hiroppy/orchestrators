@@ -15,6 +15,7 @@ minimumReleaseAgeExclude:
   - drizzle-kit
   - drizzle-orm
   - better-sqlite3@13.1.1
+  - globster@1.0.1
 overrides:
   "@slack/types": "3.3.1"
   "@slack/web-api": "8.6.0"
