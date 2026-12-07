@@ -20,8 +20,8 @@
   },
   "devDependencies": {
     "knip": "6.53.0",
-    "oxfmt": "0.81.0",
-    "oxlint": "1.96.0"
+    "oxfmt": "0.82.0",
+    "oxlint": "1.97.0"
   },
   "packageManager": "pnpm@12.26.0"
 }
