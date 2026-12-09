@@ -18,7 +18,7 @@ minimumReleaseAgeExclude:
   - globster@1.0.1
 overrides:
   "@slack/types": "3.3.1"
-  "@slack/web-api": "8.6.0"
+  "@slack/web-api": "8.7.0"
 allowBuilds:
   better-sqlite3: true
   esbuild: true
