@@ -182,7 +182,7 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  '@slack/types': 3.4.0
+  '@slack/types': 3.5.0
   '@slack/web-api': 8.9.0
 
 importers:
@@ -1209,8 +1209,8 @@ packages:
     peerDependencies:
       undici: ^7.0.0 || ^8.0.0
 
-  '@slack/types@3.4.0':
-    resolution: {integrity: sha512-DAsNSfq7lroDZtzouHvRdr+X+j92bDAXdaHPlF+aw/+JVZdWeoGUntSXnvIbc3xZwTj9yjMvmrV5bbeRdZWmHg==}
+  '@slack/types@3.5.0':
+    resolution: {integrity: sha512-Lrv9kU0D32U6H786tZv1kEEQNHPmcuztPUM6KsFHKdfVT7mLsUIrLYZ2DPk5DuYRLJfWe93jVoCGWO8EyP6U9Q==}
     engines: {node: '>= 20', npm: '>=9.6.4'}
 
   '@slack/web-api@8.9.0':
@@ -2490,7 +2490,7 @@ snapshots:
       '@slack/logger': 5.0.0
       '@slack/oauth': 4.0.2
       '@slack/socket-mode': 3.2.0(undici@7.29.0)
-      '@slack/types': 3.4.0
+      '@slack/types': 3.5.0
       '@slack/web-api': 8.9.0
       '@types/express': 5.0.6
       express: 5.2.1
@@ -2521,12 +2521,12 @@ snapshots:
       eventemitter3: 5.0.4
       undici: 7.29.0
 
-  '@slack/types@3.4.0': {}
+  '@slack/types@3.5.0': {}
 
   '@slack/web-api@8.9.0':
     dependencies:
       '@slack/logger': 5.0.0
-      '@slack/types': 3.4.0
+      '@slack/types': 3.5.0
       '@types/node': 26.6.12
       '@types/retry': 0.12.5
       eventemitter3: 5.0.4
