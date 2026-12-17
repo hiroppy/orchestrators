@@ -14,7 +14,7 @@
     "db:studio": "drizzle-kit studio"
   },
   "dependencies": {
-    "@slack/bolt": "5.2.0",
+    "@slack/bolt": "5.2.1",
     "@slack/web-api": "8.9.0",
     "better-sqlite3": "13.2.0",
     "drizzle-orm": "0.45.4",

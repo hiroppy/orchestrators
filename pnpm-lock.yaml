@@ -212,8 +212,8 @@ importers:
   watcher:
     dependencies:
       '@slack/bolt':
-        specifier: 5.2.0
-        version: 5.2.0(@types/express@5.0.6)(undici@7.29.0)
+        specifier: 5.2.1
+        version: 5.2.1(@types/express@5.0.6)(undici@7.29.0)
       '@slack/web-api':
         specifier: 8.9.0
         version: 8.9.0
@@ -1188,8 +1188,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@slack/bolt@5.2.0':
-    resolution: {integrity: sha512-TnpSfcde4N/dIOzmcuaNQbcZXk437866YBFrvwxc6B04dbnU0xTkYsC346BaQ/FIEleUj5qsUMkTRxWm8YQOkw==}
+  '@slack/bolt@5.2.1':
+    resolution: {integrity: sha512-tsm7AUvEk2FZi0l259Gu1BB6DOFS6XGQhRyvUEj7Ui15/aiRIW/pbe66ck6e4UcGnq2aNZ7vnWlu4fmQdYAMfA==}
     engines: {node: '>=20', npm: '>=9.6.4'}
     peerDependencies:
       '@types/express': ^5.0.0
@@ -1199,8 +1199,8 @@ packages:
     resolution: {integrity: sha512-VGXhmmgsAo9shdQYh4tFDndd+7nsgp0Y5h0UPDaUp8K359pBasI6YdkMqFW3mCOxLQkq09qj7o7cq6f3DuXcJQ==}
     engines: {node: '>= 20', npm: '>=9.6.4'}
 
-  '@slack/oauth@4.0.0':
-    resolution: {integrity: sha512-Aqs5bGghT+VtNcdwVOQy7CcyCfDNd9YYnZsCRukIF9p1Mxuq4uL+BjqlWQB0SeS4wzrLzePPgvj8JDuQil+ezA==}
+  '@slack/oauth@4.0.2':
+    resolution: {integrity: sha512-pMFbVVGjxusFSCR9gy2wLJ4I3xMpofQJUb9hSQtL046cfsQrHWGDFdt+dSNRCRmzURx6+9O9iCDT0UrONl71yQ==}
     engines: {node: '>=20', npm: '>=9.6.4'}
 
   '@slack/socket-mode@3.2.0':
@@ -2485,10 +2485,10 @@ snapshots:
   '@oxlint/binding-win32-x64-msvc@1.98.0':
     optional: true
 
-  '@slack/bolt@5.2.0(@types/express@5.0.6)(undici@7.29.0)':
+  '@slack/bolt@5.2.1(@types/express@5.0.6)(undici@7.29.0)':
     dependencies:
       '@slack/logger': 5.0.0
-      '@slack/oauth': 4.0.0
+      '@slack/oauth': 4.0.2
       '@slack/socket-mode': 3.2.0(undici@7.29.0)
       '@slack/types': 3.4.0
       '@slack/web-api': 8.9.0
@@ -2505,7 +2505,7 @@ snapshots:
     dependencies:
       '@types/node': 26.6.12
 
-  '@slack/oauth@4.0.0':
+  '@slack/oauth@4.0.2':
     dependencies:
       '@slack/logger': 5.0.0
       '@slack/web-api': 8.9.0
