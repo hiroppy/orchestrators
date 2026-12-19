@@ -23,5 +23,5 @@
     "oxfmt": "0.83.0",
     "oxlint": "1.98.0"
   },
-  "packageManager": "pnpm@12.29.0"
+  "packageManager": "pnpm@12.30.1"
 }
